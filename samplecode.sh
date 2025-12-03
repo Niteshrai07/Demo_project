@@ -1,2 +1,2 @@
 echo “welcome to the demo project"
-Doing for testing purpose
+echo "Doing for testing purpose"
